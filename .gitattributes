@@ -1,0 +1,2 @@
+Assets/HoloLab/Vegetation/Keyaki_ss1/Models/*.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/Fonts/NotoSansJP-Regular[[:space:]]SDF.asset filter=lfs diff=lfs merge=lfs -text
